@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nature Bliss</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background-color: #f4f9f4;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to right, #2e8b57, #3cb371);
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #256f45;
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .gallery h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nature Bliss</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Explore the Beauty of Nature</h2>
+        <p>Feel the calm, peace, and freshness of the natural world</p>
+        <a href="#gallery" class="btn">View Gallery</a>
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+    <h2>Nature Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Forest">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Ocean">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Mountains">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Valley">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="River">
+        <img src="https://images.unsplash.com/photo-1499346030926-9a72daac6c63" alt="Sunset">
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Nature Bliss | Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
